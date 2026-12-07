@@ -1,6 +1,9 @@
 ---
 layout: default
 title: Sydney Schiffner Portfolio
+
+---
+
 <nav class="section-nav" markdown="1">
 [About Me](#about-me)
 [Past GIS Projects](#past-gis-projects)
