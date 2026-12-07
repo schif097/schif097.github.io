@@ -150,6 +150,8 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     - Managing Student Workers
     - Performing Fieldwork
     - Data Collection
+    - Analyzing Agronomic Data
+    - Writing and Publishing Manuscripts
 
 ---
 
