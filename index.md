@@ -192,7 +192,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 # Website Profiles and Contact Information
 
 <div class="social-logos">
-  <a href="www.linkedin.com/in/sydney-schiffner-2846b060" class="logo-img-link" target="_blank" rel="noopener" title="LinkedIn">
+  <a href="https://linkedin.com/in/sydney-schiffner-2846b060" class="logo-img-link" target="_blank" rel="noopener" title="LinkedIn">
     <img src="images/LI-Logo.png" alt="LinkedIn">
   </a>
   <a href="https://scholar.google.com/citations?user=DLiJzXcAAAAJ&hl=en" class="logo-img-link" target="_blank" rel="noopener" title="Google Scholar">
