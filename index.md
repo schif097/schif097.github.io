@@ -146,6 +146,15 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 
 ---
 
+# Research Skills
+- Designing Experiments
+- Plot Plan Development
+- Managing Student Workers
+- Performing Fieldwork
+- Data Collection
+
+---
+
 # Relevant Coursework
 - GIS
     - GIS for Natural Resource Management
