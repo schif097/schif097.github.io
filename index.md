@@ -4,19 +4,6 @@ title: Sydney Schiffner Portfolio
 
 ---
 
-<nav class="section-nav" markdown="1">
-[About Me](#about-me)
-[Past GIS Projects](#past-gis-projects)
-[Current Research Projects](#current-research-projects)
-[Software Skills](#software-skills)
-[Relevant Coursework](#relevant-coursework)
-[Service](#service)
-[Website Profiles and Contact Information](#website-profiles-and-contact-information)
-[Photos in the Field!](#photos-in-the-field)
-</nav>
-
----
-
 # About Me
 
 <img align = "right" src="images/ProfPicFlowers1.jpg" style=" width: 30%;">
