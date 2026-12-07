@@ -12,8 +12,9 @@ title: Sydney Schiffner Portfolio
 [Relevant Coursework](#relevant-coursework)
 [Service](#service)
 [Website Profiles and Contact Information](#website-profiles-and-contact-information)
-[Photos in the Field!](#field-photos)
+[Photos in the Field!](#photos-in-the-field)
 </nav>
+
 ---
 
 # About Me
