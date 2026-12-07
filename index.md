@@ -179,7 +179,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 
 ---
 
-# Shameless Self Promotion
+# Website Profiles/Contact Information
 
 <div class="social-logos">
   <a href="www.linkedin.com/in/sydney-schiffner-2846b060" class="logo-img-link" target="_blank" rel="noopener" title="LinkedIn">
