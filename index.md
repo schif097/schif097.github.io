@@ -95,7 +95,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
       <p class="card-description">
         As a technician in the Smith Lab I manage the research plots and breeding program of the potential perennial oilseed Silflower. It is currently being researched as a potential oilseed and/or forage crop. Our goals are to domesticate the plant to incorporate it into agricultural systems to increase sustainability.
       </p>
-      <a href="https://smithlab.cfans.umn.edu/silflower-overview" class="card-button">Silflower Smith Lab Website</a>
+      <a href="https://smithlab.cfans.umn.edu/silflower-overview" class="card-button">Smith Lab Silflower Website</a>
     </div>
   </article>
 
