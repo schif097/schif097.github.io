@@ -1,3 +1,23 @@
+@import "{{ site.theme }}";
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* Override Cayman's default button margins so flexbox gap handles spacing evenly */
+.section-nav .btn {
+  margin: 0;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+}
 /* Base Layout Settings */
 * {
   box-sizing: border-box;
