@@ -1,6 +1,16 @@
 ---
 layout: default
 title: Sydney Schiffner Portfolio
+<nav class="section-nav" markdown="1">
+[About Me](#about-me)
+[Past GIS Projects](#past-gis-projects)
+[Current Research Projects](#current-research-projects)
+[Software Skills](#software-skills)
+[Relevant Coursework](#relevant-coursework)
+[Service](#service)
+[Website Profiles and Contact Information](#website-profiles-and-contact-information)
+[Photos in the Field!](#field-photos)
+</nav>
 ---
 
 # About Me
@@ -179,7 +189,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 
 ---
 
-# Website Profiles/Contact Information
+# Website Profiles and Contact Information
 
 <div class="social-logos">
   <a href="www.linkedin.com/in/sydney-schiffner-2846b060" class="logo-img-link" target="_blank" rel="noopener" title="LinkedIn">
