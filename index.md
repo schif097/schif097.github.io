@@ -134,24 +134,22 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 
 ---
 
-# Software Skills
-- R and RStudio statistical software
-- ArcGIS Pro
-- ArcGIS Online
-- Python
-- ImageJ
-- MySQL for database systems
-- Microsoft Suite (Word, Excel, Powerpoint)
-- Google Suite (Docs, Sheets, Slides)
-
----
-
-# Research Skills
-- Designing Experiments
-- Plot Plan Development
-- Managing Student Workers
-- Performing Fieldwork
-- Data Collection
+# Relevant Skills
+- Software
+    - R and RStudio statistical software
+    - ArcGIS Pro
+    - ArcGIS Online
+    - Python
+    - ImageJ
+    - MySQL for database systems
+    - Microsoft Suite (Word, Excel, Powerpoint)
+    - Google Suite (Docs, Sheets, Slides)
+- Research
+    - Designing Experiments
+    - Plot Plan Development
+    - Managing Student Workers
+    - Performing Fieldwork
+    - Data Collection
 
 ---
 
