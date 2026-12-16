@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sydney Schiffner Portfolio
+title: Sydney Schiffner
 
 ---
 
