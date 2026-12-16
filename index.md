@@ -183,9 +183,9 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
 - 2021 - 2026
   - Silflower Annual Meeting Facilitator
 - 2016 - 2018
-  - Committee Member for Production Agrculture Symposium at UMN  
+  - Committee Member for UMN Production Agrculture Symposium  
 - 2017
-  - Co-chair for Production Agriculture Symposium at UMN
+  - Co-chair for UMN Production Agriculture Symposium
 
 ---
 
