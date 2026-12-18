@@ -106,7 +106,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
       <p class="card-description">
         We plan to analyze how yield and physiological traits change over time as silflower plants age. We're also seeing how different families respond to aging over time.
       </p>
-      <a href="https://youtu.be/JavZId1mO5k?si=lR2r42d92uJl27M1&t=3881" class="card-button">YouTube Video</a>
+      <a href="https://youtu.be/JavZId1mO5k?si=lR2r42d92uJl27M1&t=3881" class="card-button">Forever Green Presentation Recording</a>
     </div>
   </article>
 
