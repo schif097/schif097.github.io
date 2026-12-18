@@ -65,7 +65,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     <div class="card-content">
       <h2 class="card-title">Calculating NDVI values for Spring and Fall and Snow Cover to Examine Trends in Winter Survival</h2>
       <p class="card-description">
-        Using Python, ArcGIS Pro, and satellite imagery obtained from Google and PlanetLabs. First examined NDVI values for fall establishment and spring regrowth. Then used compilation of imagery taken during the winter to map snow cover on field over time to visualize snow cover trends.  
+        Using Python, ArcGIS Pro, and satellite imagery obtained from Google and PlanetLabs. First examined NDVI values for fall establishment and spring regrowth. Then used compilation of imagery taken during the winter to map snow cover on field over time to visualize snow cover trends. Performed as a part of classwork for GIS 5571 (Intermediate Spatial Data Analaysis) in Fall 2025. 
       </p>
     </div>
   </article>
@@ -75,7 +75,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     <div class="card-content">
       <h2 class="card-title">NOAA Weather Station Toolbox</h2>
       <p class="card-description">
-        Using Python, and NOAA weather station API a toolbox was created where users can input a target location's latitude and longitude, distance from target point, and years of interest. The toolbox will output a shapefile summarizing available NOAA data and weather stations within the area of interest, how distant it is from the initial target point and a .csv file with information on the weather stations.
+        Using Python, and NOAA weather station API a toolbox was created where users can input a target location's latitude and longitude, distance from target point, and years of interest. The toolbox will output a shapefile summarizing available NOAA data and weather stations within the area of interest, how distant it is from the initial target point and a .csv file with information on the weather stations. Generated as classwork for GIS 5572 (Advanced Spatial Data Analysis) in Spring 2026.
       </p>
       <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily" class="card-button">NOAA GHCNd Info</a>
     </div>
