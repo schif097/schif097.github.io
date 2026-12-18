@@ -34,7 +34,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
       <p class="card-description">
         Using RStudio, ArcGIS Pro, Python, and data obtained from T3 Database for the WMBT trial, multiple years of survival data were made into individual maps, and then made into a gif file that cycles through each individual year of survival to examine trends.
       </p>
-      <a href="https://smithlab.cfans.umn.edu/barley/winter-malting-barley-trial" class="card-button">WMBT Trial Info</a>
+      <a href="https://github.com/schif097/GIS5572FinalProject" class="card-button">GitHub Link</a>
     </div>
   </article>
 
