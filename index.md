@@ -32,20 +32,19 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     <div class="card-content">
       <h2 class="card-title">Winter Malting Barley Trial Survival - Individual Years</h2>
       <p class="card-description">
-        Using RStudio, ArcGIS Pro, Python, and data obtained from T3 Database for the WMBT trial, multiple years of survival data were made into individual maps, and then made into a gif file that cycles through each individual year of survival to examine trends.
+        Using RStudio, ArcGIS Pro, Python, and data obtained from T3 Database for the WMBT trial, multiple years of survival data were made into individual maps, and then made into a gif file that cycles through each individual year of survival to examine trends. Improved and published on GitHub as a part of classwork for GIS 5572 (Advanced Spatial Data Analysis) in Spring 2026.
       </p>
       <a href="https://github.com/schif097/GIS5572FinalProject" class="card-button">GitHub Link</a>
     </div>
   </article>
 
   <article class="card">
-    <img src="images/WMBTYieldDiffMap.png" alt="WMBT Yield Diff Avg" class="card-image">
+    <img src="images/InsideGISViewerScreenshot.png" alt="Internal Imagery Viewer App" class="card-image">
     <div class="card-content">
-      <h2 class="card-title">Winter Barley versus Spring Barley Yield Difference</h2>
+      <h2 class="card-title">UMN Campus Internal Imagery GIS Viewer App</h2>
       <p class="card-description">
-        Using RStudio, ArcGIS Pro, Python, data obtained from T3 Database from WMBT trial, and data obtained from the USDA-NASS API for barley yields across the US. Average differences between winter barley and spring barley yields across years were calculated and then plotted on a map.  
+        Using ArcGIS Online, 360 degree Imagery, and Google Drive. Collected and placed internal 360-degree imagery to help map internal spaces for Anderson Hall and Rarig Center on UMN West Bank. Ideal use for this system is for University Services and Facilities Management to track assets in internal spaces of university buildings. Helped identify potential issues including difficulty photographing 'public' spaces and mapping 3D stairwells onto a 2D framework. Performed as a part of classwork for GIS 8501 (GIS Project Management and Professional Development) in Fall 2026.
       </p>
-      <a href="https://smithlab.cfans.umn.edu/barley/winter-malting-barley-trial" class="card-button">WMBT Trial Info</a>
     </div>
   </article>
   
