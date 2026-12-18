@@ -38,16 +38,6 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     </div>
   </article>
 
-  <article class="card">
-    <img src="images/InsideGISViewerScreenshot.png" alt="Internal Imagery Viewer App" class="card-image">
-    <div class="card-content">
-      <h2 class="card-title">UMN Campus Internal Imagery GIS Viewer App</h2>
-      <p class="card-description">
-        Using ArcGIS Online, 360 degree Imagery, and Google Drive. Collected and placed internal 360-degree imagery to help map internal spaces for Anderson Hall and Rarig Center on UMN West Bank. Ideal use for this system is for University Services and Facilities Management to track assets in internal spaces of university buildings. Helped identify potential issues including difficulty photographing 'public' spaces and mapping 3D stairwells onto a 2D framework. Performed as a part of classwork for GIS 8501 (GIS Project Management and Professional Development) in Fall 2026.
-      </p>
-    </div>
-  </article>
-  
    <article class="card">
     <img src="images/BarleyYldDiffIndYearsThru2025.gif" alt="WMBT Yield Diff Ind" class="card-image">
     <div class="card-content">
@@ -59,7 +49,6 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
     </div>
   </article>
 
-
   <article class="card">
     <img src="images/FlowchartForArialImageryAnalysis.jpg" alt="Aerial Imagery Analysis" class="card-image">
     <div class="card-content">
@@ -69,7 +58,7 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
       </p>
     </div>
   </article>
-  
+
    <article class="card">
     <img src="images/ToolboxForFindingWeatherStations.jpg" alt="Weather Station Toolbox" class="card-image">
     <div class="card-content">
@@ -78,6 +67,16 @@ Wecome to my website! My name is Sydney Schiffner and I'm currently working as a
         Using Python, and NOAA weather station API a toolbox was created where users can input a target location's latitude and longitude, distance from target point, and years of interest. The toolbox will output a shapefile summarizing available NOAA data and weather stations within the area of interest, how distant it is from the initial target point and a .csv file with information on the weather stations. Generated as classwork for GIS 5572 (Advanced Spatial Data Analysis) in Spring 2026.
       </p>
       <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily" class="card-button">NOAA GHCNd Info</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <img src="images/InsideGISViewerScreenshot.png" alt="Internal Imagery Viewer App" class="card-image">
+    <div class="card-content">
+      <h2 class="card-title">UMN Campus Internal Imagery GIS Viewer App</h2>
+      <p class="card-description">
+        Using ArcGIS Online, 360 degree Imagery, and Google Drive. Collected and placed internal 360-degree imagery to help map internal spaces for Anderson Hall and Rarig Center on UMN West Bank. Ideal use for this system is for University Services and Facilities Management to track assets in internal spaces of university buildings. Helped identify potential issues including difficulty photographing 'public' spaces and mapping 3D stairwells onto a 2D framework. Performed as a part of classwork for GIS 8501 (GIS Project Management and Professional Development) in Fall 2026.
+      </p>
     </div>
   </article>
 
